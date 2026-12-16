@@ -9,6 +9,6 @@ pandas>=2.0
 streamlit>=1.40
 fastapi>=0.115
 uvicorn>=0.32
-python-multipart>=0.0.12
+python-multipart>=0.0.32
 requests>=2.32
 bitsandbytes>=0.45
